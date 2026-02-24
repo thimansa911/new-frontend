@@ -4,7 +4,6 @@ import LoginPage from './page/loginPage'
 import RegisterPage from './page/registerPage'
 import AdminHomePage from './page/adminPages/adminHomePage'
 import { Toaster } from 'react-hot-toast'
-import TheTest from './page/test'
 import ClientPage from './page/ClientPages/ClientPage'
 import { GoogleOAuthProvider } from '@react-oauth/google'
 
@@ -13,7 +12,7 @@ function App() {
   return (
     <BrowserRouter>
     <GoogleOAuthProvider clientId={import.meta.env.VITE_CLIENT_ID}>
-    <div className=''>
+    <div>
       <Toaster position='top-right'/>
       <Routes path="/">
           <Route path="/*" element={<ClientPage/>}/>
